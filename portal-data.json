@@ -3,8 +3,8 @@
     "brandName": "LEARNING PORTAL",
     "logoUrl": "https://drive.google.com/file/d/1AaOg7sU0id1pqCU-rgO_I6v5TLgEdtut/view?usp=sharing",
     "homeHoloImage": "https://drive.google.com/file/d/1-EKxSkvDglJvDSDlePNyrb4fSp-PMaZz/view?usp=drive_link",
-    "homeVideoDark": "https://drive.google.com/file/d/16Q6Xq3cNlZQPxY05t0cXGJ7gMbQS8mHM/view?usp=sharing",
-    "homeVideoLight": "https://drive.google.com/file/d/1T0ZX9Tdm5HThdMXNxfxlJmm3gJfj1tWI/view?usp=sharing",
+    "homeVideoDark": "dark.mp4",
+    "homeVideoLight": "light.mp4",
     "welcomePoster": "https://drive.google.com/file/d/1-EKxSkvDglJvDSDlePNyrb4fSp-PMaZz/view?usp=drive_link",
     "cloudSyncUrl": "https://realtime-database-39752-default-rtdb.europe-west1.firebasedatabase.app/portal.json",
     "cloudSyncKey": "",
@@ -448,5 +448,5 @@
       ]
     }
   ],
-  "updatedAt": 1796626837505
+  "updatedAt": 1796627214366
 }
